@@ -5,3 +5,6 @@ Idag har jag arbetat med det grundläggande "skalet" till sidan. Detta innefatta
 
 12/2 
 Idag har jag fortsatt på koden för att kunna logga in på sidan. Min plan är att jag kommenterar bort den koden när jag sedan går "tillbaka" för att jobba på huvudsidan för enkelhetens skull, alltså ser jag inga problem med att få gjort det nu direkt. Jag har även gjort gjort lite mer CSS idag, främst för inloggningssidan. 
+
+19/3
+Idag arbetade jag med bilderna i artiklarna först och främst. Det är dessa som visas upp i shoppen där användarna ska kolla efter en gitarr de vill köpa. Problemet var att hitta en metod att anpassa bilderna till deras respektive box i gridsystemet. Eftersom de hade olika storlekar går det inte att manuellt göra en anpassning som blir bra för samtliga bilder. Jag använde därför flexbox, justify content center och align items center på artiklarna och därefter satte jag en max width och height på bilderna för att de skulle bli lite luftigare i boxarna. Detta blev en bra lösning. Fortsatt jobb är att göra någon sorts knapp att lägga till artiklarna i en varukorg dit man sedan kan navigera för att göra sitt köp. Jag tänker att jag förmodligen ska fixa en ny get route för detta.  
