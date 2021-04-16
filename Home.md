@@ -11,3 +11,6 @@ Idag arbetade jag med bilderna i artiklarna först och främst. Det är dessa so
 
 26/3
 Idag började jag arbeta med databasen för att kunna loopa fram produkterna (gitarrerna) man ska kunna köpa. Jag lade till "guitars" under products i databasen och de har även unika id för varje produkt. Tanken är sedan att datan från tabellen ska hämtas i app.rb och användas i en slim-fil för att kunna loopa fram produkterna som sedan ska bli en länk man kan klicka på och ta en vidare till en köpsida. Idag började jag hämta tabellen från db browser i app.rb och kommer fortsätta därifrån nästa vecka. 
+
+16/4
+Idag har jag gjort ett formulär för varje artikel (gitarrerna) som har varsitt id och är en submitknapp som ska leda till att man kan köpa produkten. Sedan gjorde jag en "seed-sida" vars syfte är att rensa databasen på dess products och sedan lägga till varje gitarr med deras respektive id, namn samt bildsökväg. Denna tabellen kommer jag sedan hämta i ruby för att skicka vidare när användaren klickar på köp på någon av gitarrerna. 
